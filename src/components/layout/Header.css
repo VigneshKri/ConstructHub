@@ -1,0 +1,66 @@
+.topbar {
+  height: var(--header-height);
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 20px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.topbar-menu-btn {
+  display: none;
+  background: none; border: none; color: var(--text-secondary);
+  padding: 6px; border-radius: var(--radius); cursor: pointer;
+  transition: var(--transition);
+}
+.topbar-menu-btn:hover { background: var(--bg-tertiary); color: var(--text-primary); }
+@media (max-width: 768px) { .topbar-menu-btn { display: flex; align-items: center; } }
+
+.topbar-search {
+  flex: 1; max-width: 400px;
+  display: flex; align-items: center; gap: 8px;
+  padding: 7px 12px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.topbar-search:hover { border-color: var(--accent); color: var(--text-secondary); }
+.topbar-search kbd {
+  margin-left: auto; font-size: 0.75rem;
+  padding: 2px 6px; border-radius: 4px;
+  background: var(--bg-secondary); border: 1px solid var(--border);
+  color: var(--text-muted); font-family: inherit;
+}
+
+.topbar-actions { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+
+.topbar-btn {
+  background: none; border: none;
+  color: var(--text-secondary);
+  padding: 7px; border-radius: var(--radius);
+  cursor: pointer; transition: var(--transition);
+  display: flex; align-items: center;
+  position: relative;
+}
+.topbar-btn:hover { background: var(--bg-tertiary); color: var(--text-primary); }
+.logout-btn:hover { color: var(--danger); }
+
+.notification-badge {
+  position: absolute; top: 2px; right: 2px;
+  min-width: 16px; height: 16px;
+  background: var(--danger);
+  border-radius: 999px;
+  font-size: 0.625rem; font-weight: 700;
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  padding: 0 3px;
+}

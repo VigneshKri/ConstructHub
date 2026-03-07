@@ -1,0 +1,17 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# SPA fallback — all routes served by index.html (React Router handles the rest)
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
+
+# Required for WebGPU / SharedArrayBuffer (WebLLM in-browser inference)
+# Without these, the WebLLM provider will fail to initialise in production.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cross-Origin-Opener-Policy   = "same-origin"
+    Cross-Origin-Embedder-Policy = "require-corp"

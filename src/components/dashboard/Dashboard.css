@@ -1,0 +1,26 @@
+.kpi-icon-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.kpi-icon { width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+.kpi-value { font-size: 1.875rem; font-weight: 800; color: var(--text-primary); line-height: 1; margin-bottom: 4px; }
+.kpi-meta { display: flex; flex-direction: column; gap: 2px; margin-top: 4px; }
+
+.pie-legend { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.pie-legend-item { display: flex; align-items: center; gap: 8px; font-size: 0.8125rem; }
+.pie-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.pie-count { margin-left: auto; font-weight: 600; }
+
+.risk-bars { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+.risk-bar-item {}
+.risk-bar-header { display: flex; justify-content: space-between; margin-bottom: 6px; font-size: 0.875rem; }
+.risk-bar-label { font-weight: 500; }
+.risk-bar-count { font-weight: 700; }
+.risk-status-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 8px; }
+.risk-status-item { text-align: center; padding: 8px; background: var(--bg-tertiary); border-radius: var(--radius); }
+.risk-status-count { font-size: 1.25rem; font-weight: 700; }
+.risk-status-label { font-size: 0.6875rem; color: var(--text-muted); text-transform: capitalize; }
+
+.project-list { display: flex; flex-direction: column; gap: 14px; }
+.project-item {}
+.project-item-header { display: flex; justify-content: space-between; align-items: baseline; }
+.project-item-name { font-size: 0.875rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 200px; }
+.project-item-pct { font-size: 0.8125rem; font-weight: 700; color: var(--accent); }
+.project-item-sub { font-size: 0.75rem; color: var(--text-muted); margin-top: 4px; }

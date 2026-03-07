@@ -1,0 +1,47 @@
+.rt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+.rt-table th {
+  padding: 10px 10px;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border-bottom: 2px solid var(--border);
+  white-space: nowrap;
+}
+.rt-table th.rt-cohort-col { text-align: left; min-width: 100px; padding-left: 16px; }
+.rt-table th.rt-users-col { min-width: 60px; }
+
+.rt-cohort-name {
+  padding: 9px 10px 9px 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border);
+}
+.rt-users {
+  padding: 9px 10px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+.rt-cell {
+  padding: 9px 10px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  border-bottom: 1px solid var(--border);
+  transition: filter 0.1s;
+}
+.rt-cell:hover { filter: brightness(0.93); }
+.rt-empty {
+  padding: 9px 10px;
+  text-align: center;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+}
+.rt-avg-row td { border-top: 2px solid var(--border); border-bottom: none; }
